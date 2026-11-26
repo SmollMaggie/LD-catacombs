@@ -5,6 +5,12 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"E:/Github repository/LD-catacombs/Content/Blueprints/Game/Level1/L1_Character.uasset",
+				"E:/Github repository/LD-catacombs/Content/Blueprints/Actors/Catacombs/BP_LightSafeZone.uasset",
+				"E:/Github repository/LD-catacombs/Content/Maps/Level1_BuiltData.uasset",
+				"E:/Github repository/LD-catacombs/Content/Maps/Level1.umap",
+				"E:/Github repository/LD-catacombs/Content/Blueprints/ActorComponents/BPC_Inventory.uasset",
+				"E:/Github repository/LD-catacombs/Content/UMG/Inventory/W_InventorySlot.uasset",
 				"C:/Users/PC COMPUTER/Documents/Unreal Projects/HorrorProject 5.5/Content/StarterContent/Architecture/Floor_400x400.uasset",
 				"C:/Users/PC COMPUTER/Documents/Unreal Projects/HorrorProject 5.5/Content/Maps/Level1.umap",
 				"C:/Users/PC COMPUTER/Documents/Unreal Projects/HorrorProject 5.5/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset",
